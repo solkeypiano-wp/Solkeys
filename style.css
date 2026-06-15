@@ -275,11 +275,22 @@ h2 {
     text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
 }
 
-.hero-content p {
-    font-size: 1.3rem;
-    max-width: 650px;
-    margin: 0 auto 35px auto;
+.hero-headline {
+    font-size: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto 18px auto;
     color: var(--text-main);
+    font-weight: 500;
+    line-height: 1.5;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    font-family: var(--font-heading);
+}
+
+.hero-subheadline {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    color: var(--text-muted);
     font-weight: 300;
     line-height: 1.7;
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
@@ -897,9 +908,16 @@ footer {
         line-height: 1.25;
     }
 
-    .hero-content p {
-        font-size: 1.1rem;
-        margin-bottom: 30px;
+    .hero-headline {
+        font-size: 1.25rem;
+        margin-bottom: 12px;
+        line-height: 1.4;
+    }
+
+    .hero-subheadline {
+        font-size: 0.95rem;
+        margin-bottom: 25px;
+        line-height: 1.5;
     }
 
     /* Pathway Section Grid Adjustments */
