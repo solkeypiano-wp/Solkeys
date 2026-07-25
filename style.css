@@ -21,9 +21,10 @@
     --border-color: rgba(183, 110, 121, 0.15);
     /* Subtle metallic border tint */
 
-    --font-heading: 'Outfit', sans-serif;
+    --font-heading: 'DM Serif Display', serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
     --font-accent: 'Cinzel', serif;
+    --font-hero: 'DM Serif Display', serif;
 }
 
 /* --- Base Reset --- */
@@ -47,7 +48,7 @@ h2,
 h3 {
     font-family: var(--font-heading);
     color: var(--rose-gold);
-    font-weight: 600;
+    font-weight: 400;
 }
 
 p {
@@ -211,10 +212,14 @@ nav {
 
 /* --- Sections Common --- */
 section {
-    padding: 120px 10%;
+    padding: 100px 10%;
+    background-color: var(--bg-dark);
 }
 
-section:nth-child(even) {
+/* Explicit Alternating Backgrounds */
+#objections,
+#features,
+#about {
     background-color: var(--bg-light);
 }
 
@@ -267,10 +272,11 @@ h2 {
 }
 
 .hero-content h1 {
-    font-size: 4.5rem;
+    font-family: var(--font-hero);
+    font-size: 4.4rem;
     margin-bottom: 25px;
-    line-height: 1.15;
-    font-weight: 600;
+    line-height: 1.25;
+    font-weight: 400;
     letter-spacing: 1px;
     text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
 }
@@ -299,11 +305,14 @@ h2 {
 /* --- Objections Section Styling --- */
 #objections {
     background-color: var(--bg-light);
-    padding-bottom: 60px;
 }
 
-#pathway {
-    padding-top: 60px;
+#objections h3 {
+    font-family: var(--font-heading);
+    color: var(--text-muted);
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    line-height: 1.4;
 }
 
 .grid-container {
@@ -376,25 +385,70 @@ h2 {
 
 /* --- Pathway Section & Features Grid --- */
 .pathway-features {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin: 60px auto;
+    position: relative;
+    max-width: 800px;
+    padding-left: 80px;
+}
+
+/* Vertical timeline connector line */
+.roadmap-connector-line {
+    position: absolute;
+    top: 20px;
+    bottom: 20px;
+    left: 50px; /* Aligned with the center of the card dots */
+    width: 2px;
+    background: linear-gradient(180deg, var(--rose-gold) 0%, var(--rose-gold-dark) 50%, var(--rose-gold) 100%);
+    z-index: 1;
 }
 
 .feature-card {
     background: linear-gradient(145deg, var(--bg-card) 0%, var(--bg-dark) 100%);
-    padding: 40px 30px;
+    padding: 35px 35px;
     border: 1px solid var(--border-color);
     border-radius: 8px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    z-index: 2;
+    text-align: left;
+}
+
+.roadmap-card-dot {
+    position: absolute;
+    top: 30px;
+    left: -50px; /* Centered on the vertical line */
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--bg-dark);
+    border: 2px solid var(--rose-gold);
+    color: var(--text-main);
+    font-family: var(--font-accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px rgba(183, 110, 121, 0.35);
+    z-index: 3;
     transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
 .feature-card:hover {
     border-color: rgba(197, 143, 151, 0.4);
-    transform: translateY(-5px);
+    transform: translateX(5px);
     box-shadow: 0 15px 40px rgba(197, 143, 151, 0.08), 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Card hover lights up the dot */
+.feature-card:hover .roadmap-card-dot {
+    background-color: var(--rose-gold);
+    color: var(--bg-dark);
+    box-shadow: 0 0 25px rgba(183, 110, 121, 0.6);
 }
 
 .feature-card h3 {
@@ -529,8 +583,8 @@ h2 {
     display: flex;
     align-items: center;
     gap: 12px;
-    background: rgba(229, 192, 123, 0.08); /* subtle gold accent tint */
-    border: 1px dashed rgba(229, 192, 123, 0.3);
+    background: rgba(183, 110, 121, 0.08); /* subtle rose gold tint */
+    border: 1px dashed rgba(183, 110, 121, 0.3);
     color: var(--text-main);
     padding: 14px 20px;
     border-radius: 6px;
@@ -545,7 +599,7 @@ h2 {
 }
 
 .cohort-badge strong {
-    color: var(--gold-accent);
+    color: var(--rose-gold);
 }
 
 .investment-features-list {
@@ -824,18 +878,32 @@ footer {
 }
 
 @media (max-width: 1200px) {
-    .grid-container,
-    .pathway-features {
+    .grid-container {
         grid-template-columns: repeat(2, 1fr);
+        gap: 60px 30px;
+    }
+}
+
+/* Tablet Navigation Optimization */
+@media (max-width: 1024px) {
+    nav {
+        padding: 18px 4%;
+    }
+    .nav-links {
+        gap: 18px;
+    }
+    .nav-links a {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
     }
 }
 
 /* --- Responsive Media Queries --- */
-@media (max-width: 768px) {
+@media (max-width: 850px) {
 
-    .grid-container,
-    .pathway-features {
+    .grid-container {
         grid-template-columns: 1fr;
+        gap: 60px;
     }
 
     /* Mobile Navigation Drawer */
@@ -887,6 +955,15 @@ footer {
         padding: 70px 24px;
     }
 
+    .about-container {
+        gap: 30px !important;
+        margin-top: 25px !important;
+    }
+
+    .checkout-card {
+        padding: 40px 20px;
+    }
+
     h2 {
         font-size: 2.2rem;
     }
@@ -920,13 +997,26 @@ footer {
         line-height: 1.5;
     }
 
-    /* Pathway Section Grid Adjustments */
+    /* Pathway Section Vertical Adjustments */
     .pathway-features {
-        gap: 20px;
+        padding-left: 60px;
+        gap: 40px;
+    }
+
+    .roadmap-connector-line {
+        left: 30px;
+    }
+
+    .roadmap-card-dot {
+        left: -48px;
+        width: 36px;
+        height: 36px;
+        top: 25px;
+        font-size: 1rem;
     }
 
     .feature-card {
-        padding: 30px 24px;
+        padding: 30px 24px 30px 24px;
     }
 
     /* Fees & FAQ column layout */
@@ -968,5 +1058,52 @@ footer {
     .pricing-plans {
         flex-direction: column;
         gap: 15px;
+    }
+}
+
+
+
+/* --- What You Get Inside Table/Row Layout --- */
+.inside-container {
+    max-width: 900px;
+    margin: 40px auto 0 auto;
+    border-top: 1px solid rgba(183, 110, 121, 0.15);
+}
+.inside-row {
+    display: grid;
+    grid-template-columns: 32% 68%;
+    gap: 30px;
+    padding: 28px 10px;
+    border-bottom: 1px solid rgba(183, 110, 121, 0.15);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    align-items: flex-start;
+}
+.inside-row:hover {
+    background-color: rgba(183, 110, 121, 0.03);
+    padding-left: 20px;
+}
+.inside-row-title {
+    font-family: var(--font-body);
+    color: var(--text-main);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+.inside-row-desc {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+@media (max-width: 850px) {
+    .inside-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px 0;
+    }
+    .inside-row:hover {
+        padding-left: 0;
+        background-color: transparent;
     }
 }
