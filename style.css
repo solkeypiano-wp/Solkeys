@@ -1418,6 +1418,10 @@ footer {
     flex-direction: column;
 }
 
+.difference-col h2 {
+    font-size: 2.2rem;
+}
+
 .choose-stack {
     display: flex;
     flex-direction: column;
@@ -1469,6 +1473,10 @@ footer {
     .difference-grid {
         grid-template-columns: 1fr;
         gap: 50px;
+    }
+
+    .difference-col h2 {
+        font-size: 1.9rem;
     }
 }
 
