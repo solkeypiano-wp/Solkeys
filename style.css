@@ -1259,9 +1259,11 @@ footer {
         transform: translateX(-50%) scale(1.2) !important;
     }
 
-    .stage-card {
+    .stage-card,
+    .stage-card:hover,
+    .stage-card.active {
         width: 100% !important;
-        padding-left: 50px !important;
+        padding: 0 0 0 50px !important;
         text-align: left !important;
     }
 
@@ -1468,4 +1470,32 @@ footer {
         grid-template-columns: 1fr;
         gap: 50px;
     }
+}
+
+/* Outcome toggle hint inside stage card */
+.outcome-toggle-hint {
+    color: var(--rose-gold) !important;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.3s ease;
+}
+
+.stage-card:hover .outcome-toggle-hint,
+.stage-card.active .outcome-toggle-hint {
+    color: var(--rose-gold-light) !important;
+}
+
+.chevron-arrow {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.stage-card.active .chevron-arrow,
+.stage-card:hover .chevron-arrow {
+    transform: rotate(180deg);
 }
