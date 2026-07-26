@@ -652,12 +652,13 @@ h2 {
 
 .skills-bullet-list li {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 10px;
     font-size: 0.95rem;
     color: var(--text-main);
     font-weight: 300;
     margin-bottom: 0;
+    text-align: left;
 }
 
 .skills-bullet-list li::before {
@@ -665,6 +666,9 @@ h2 {
     color: var(--rose-gold);
     font-weight: bold;
     font-size: 1rem;
+    line-height: 1.4;
+    margin-top: 1px;
+    flex-shrink: 0;
 }
 
 .btn-explore {
