@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts for a premium look -->
     <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
         rel="stylesheet">
 </head>
 
@@ -16,7 +16,13 @@
 
     <!-- Navigation -->
     <nav>
-        <div class="logo"><a href="#hero">SOLKEYS</a></div>
+        <div class="logo">
+            <a href="#hero">
+                <span class="brand-main">SOLKEYS</span>
+                <span class="brand-divider" aria-hidden="true"></span>
+                <span class="brand-sub">Piano Pathway</span>
+            </a>
+        </div>
         <div class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation" role="button" tabindex="0">
             <span class="bar"></span>
             <span class="bar"></span>
@@ -36,11 +42,15 @@
     <!-- Landing/Hero Section -->
     <header id="hero">
         <div class="hero-content">
-            <h1>Your Journey to Becoming a Pianist Starts Here</h1>
-            <p class="hero-headline">A clear path from beginner to confident pianist</p>
-            <p class="hero-subheadline">Learn piano through a structured online program designed to help you build strong foundations, develop practical musical skills, and grow into a confident, independent pianist.</p>
-            <p class="hero-subheadline">Whether you're starting from zero or already know the basics, Solkeys Piano Pathway provides a step-by-step learning journey that guides you through each stage of your musical development.</p>
-            <p class="hero-subheadline">Learn through structured, drip-based lessons at your own pace, so you'll always know what to learn next and never feel overwhelmed.</p>
+            <h1 style="max-width:1000px">Your Journey to Becoming a Pianist Starts Here</h1>
+            <p class="hero-headline">
+                <span class="phrase-rotator">
+                    <span class="phrase active">Learn the Fundamentals</span>
+                    <span class="phrase">Build Your Skills</span>
+                    <span class="phrase">Play Music</span>
+                </span>
+            </p>
+            <p class="hero-subheadline">Solkeys Piano Pathway is a 12-week beginner piano program designed to help you build a solid foundation in musical understanding and practical piano playing, without the pressure of exams.</p>            
             <!-- Replace the href below with your actual email funnel link -->
             <a href="https://your-email-funnel-link.com" target="_blank" class="btn">Start Learning</a>
         </div>
@@ -48,234 +58,116 @@
 
     <!-- "Struggles & Solutions" Section -->
     <section id="objections">
-        <h2>Stop Guessing What to Learn Next</h2>
+        <h2>Learn Piano With a Clear Path</h2>
         <div class="divider"></div>
 
-        <div
-            style="display: flex; gap: 60px; flex-wrap: wrap; margin-top: 40px; justify-content: center; max-width: 1000px; margin-left: auto; margin-right: auto;">
+        <div class="comparison-grid">
+            <!-- Headers -->
+            <h3 class="col-head-left">Many piano learners struggle because they:</h3>
+            <h3 class="col-head-right">Solkeys Piano Pathway gives you a structured progression so you'll always know:</h3>
 
-            <!-- Left Column: Struggles -->
-            <div style="flex: 1; min-width: 280px;">
-                <h3>Many piano learners struggle because they:</h3>
-                <ul style="list-style: none; display: flex; flex-direction: column; gap: 20px; padding: 0;">
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-muted);">
-                        <span
-                            style="color: var(--rose-gold); font-size: 1.2rem; line-height: 1; font-weight: bold; margin-top: -2px;">•</span>
-                        <span>Learn random songs without understanding the fundamentals.</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-muted);">
-                        <span
-                            style="color: var(--rose-gold); font-size: 1.2rem; line-height: 1; font-weight: bold; margin-top: -2px;">•</span>
-                        <span>Feel stuck because they don't know what to practice next.</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-muted);">
-                        <span
-                            style="color: var(--rose-gold); font-size: 1.2rem; line-height: 1; font-weight: bold; margin-top: -2px;">•</span>
-                        <span>Memorize notes without developing real musical skills.</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-muted);">
-                        <span
-                            style="color: var(--rose-gold); font-size: 1.2rem; line-height: 1; font-weight: bold; margin-top: -2px;">•</span>
-                        <span>Jump between tutorials without a clear learning plan.</span>
-                    </li>
-                </ul>
+            <!-- Row 1 -->
+            <div class="comp-item left-item item-1">
+                <span class="bullet">•</span>
+                <span>Learn songs without understanding the fundamentals.</span>
+            </div>
+            <div class="comp-item right-item item-1">
+                <span class="check">✓</span>
+                <span>What to learn</span>
             </div>
 
-            <!-- Right Column: Solutions -->
-            <div style="flex: 1; min-width: 280px;">
-                <h3>Solkeys Piano Pathway gives you a structured progression so you'll always know:</h3>
-                <ul style="list-style: none; display: flex; flex-direction: column; gap: 20px; padding: 0;">
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-main);">
-                        <span
-                            style="color: var(--rose-gold); font-size: 1.2rem; line-height: 1; font-weight: bold;">✓</span>
-                        <span>What to learn</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-main);">
-                        <span
-                            style="color: var(--rose-gold); font-weight: bold; font-size: 1.2rem; line-height: 1;">✓</span>
-                        <span>What to practice</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-main);">
-                        <span
-                            style="color: var(--rose-gold); font-weight: bold; font-size: 1.2rem; line-height: 1;">✓</span>
-                        <span>Why you're learning it</span>
-                    </li>
-                    <li
-                        style="display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.6; color: var(--text-main);">
-                        <span
-                            style="color: var(--rose-gold); font-weight: bold; font-size: 1.2rem; line-height: 1;">✓</span>
-                        <span>How each skill prepares you for the next</span>
-                    </li>
-                </ul>
+            <!-- Row 2 -->
+            <div class="comp-item left-item item-2">
+                <span class="bullet">•</span>
+                <span>Feel overwhelmed by how much there is to learn.</span>
+            </div>
+            <div class="comp-item right-item item-2">
+                <span class="check">✓</span>
+                <span>What to practice</span>
             </div>
 
+            <!-- Row 3 -->
+            <div class="comp-item left-item item-3">
+                <span class="bullet">•</span>
+                <span>Don't know what to practice or focus on first.</span>
+            </div>
+            <div class="comp-item right-item item-3">
+                <span class="check">✓</span>
+                <span>Why you're learning it</span>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="comp-item left-item item-4">
+                <span class="bullet">•</span>
+                <span>Jump between tutorials without a clear learning plan.</span>
+            </div>
+            <div class="comp-item right-item item-4">
+                <span class="check">✓</span>
+                <span>How each skill prepares you for the next</span>
+            </div>
         </div>
     </section>
 
     <!-- The 4-Phase Pathway System Section -->
     <section id="pathway">
-        <h2>The Solkeys Piano Pathway System</h2>
+        <h2>How It Works</h2>
         <div class="divider"></div>
-        <p class="section-intro" style="margin-bottom: 20px;">A complete online piano program structured into four progressive courses.</p>
-        <p class="section-intro">Each course represents a different stage of your piano journey, helping you build your skills in a logical sequence. Start with Foundations if you’re new to piano, or choose the course that best matches your current skill level.</p>
+        <p class="section-intro">Learn. Practice. Build. Progress.</p>
 
-        <!-- Roadmap Container -->
-        <div class="roadmap-container" style="margin-top: 80px;">
+        <!-- Minimalist Vertical Timeline Roadmap Layout -->
+        <div class="vertical-timeline-container">
+            <div class="timeline-line"></div>
 
-            <!-- Roadmap Cards Grid -->
-            <div class="pathway-features" style="max-width: 1100px; margin: 0 auto;">
-
-                <!-- The vertical connector line -->
-                <div class="roadmap-connector-line"></div>
-
-                <!-- Row 1 (Course 1) -->
-                <div class="timeline-row timeline-row-left">
-                    <div class="roadmap-card-dot"></div>
-                    <div class="stage-card" onclick="toggleStage(this)" tabindex="0" role="button" aria-expanded="false">
-                        <div class="stage-header">
-                            <span class="stage-number-large">01</span>
-                            <h3 class="stage-name">FOUNDATIONS</h3>
-                            <p class="stage-tagline">Build the essential skills every pianist needs.</p>
-                            <span class="outcome-toggle-hint">
-                                <span>View learning outcomes</span>
-                                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="chevron-arrow"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                            </span>
-                            <div class="stage-header-right">
-                                <a href="#waitlist" class="btn btn-explore" onclick="event.stopPropagation();">Explore Course 1</a>
-                            </div>
-                        </div>
-                        
-                        <div class="stage-expand-wrapper">
-                            <div class="stage-expand-content">
-                                <p class="stage-description">Start your piano journey with the right foundation. Learn the fundamentals of piano playing, develop confidence at the keyboard, and build the essential skills needed for future growth.</p>
-                                <div class="stage-skills">
-                                    <h4>By the end of this course, you'll be able to:</h4>
-                                    <ul class="skills-bullet-list">
-                                        <li>Read and understand basic sheet music.</li>
-                                        <li>Play with healthy technique and posture.</li>
-                                        <li>Develop steady rhythm and coordination.</li>
-                                        <li>Understand what to focus on during practice.</li>
-                                        <li>Perform simple pieces with confidence.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <!-- Step 1 (Left) -->
+            <div class="timeline-step step-left">
+                <div class="timeline-content">
+                    <div class="timeline-large-number">01</div>
+                    <h3>Learn Live</h3>
+                    <p>Join me each week for a 30-minute live online piano lesson. Follow along as we introduce new concepts and build practical piano skills step by step.</p>
                 </div>
-
-                <!-- Row 2 (Course 2) -->
-                <div class="timeline-row timeline-row-right">
-                    <div class="roadmap-card-dot"></div>
-                    <div class="stage-card" onclick="toggleStage(this)" tabindex="0" role="button" aria-expanded="false">
-                        <div class="stage-header">
-                            <span class="stage-number-large">02</span>
-                            <h3 class="stage-name">DEVELOPMENT</h3>
-                            <p class="stage-tagline">Strengthen your skills and expand your musical ability.</p>
-                            <span class="outcome-toggle-hint">
-                                <span>View learning outcomes</span>
-                                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="chevron-arrow"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                            </span>
-                            <div class="stage-header-right">
-                                <a href="#waitlist" class="btn btn-explore" onclick="event.stopPropagation();">Explore Course 2</a>
-                            </div>
-                        </div>
-                        
-                        <div class="stage-expand-wrapper">
-                            <div class="stage-expand-content">
-                                <p class="stage-description">Build upon your foundation through guided progression as you improve your technique, reading skills, coordination, and overall musicianship.</p>
-                                <div class="stage-skills">
-                                    <h4>By the end of this course, you'll be able to:</h4>
-                                    <ul class="skills-bullet-list">
-                                        <li>Play with greater confidence and control.</li>
-                                        <li>Read music more fluently.</li>
-                                        <li>Develop stronger technical skills.</li>
-                                        <li>Understand and apply essential musical concepts.</li>
-                                        <li>Perform increasingly challenging repertoire.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Row 3 (Course 3) -->
-                <div class="timeline-row timeline-row-left">
-                    <div class="roadmap-card-dot"></div>
-                    <div class="stage-card" onclick="toggleStage(this)" tabindex="0" role="button" aria-expanded="false">
-                        <div class="stage-header">
-                            <span class="stage-number-large">03</span>
-                            <h3 class="stage-name">EXPANSION</h3>
-                            <p class="stage-tagline">Become a more expressive and versatile pianist.</p>
-                            <span class="outcome-toggle-hint">
-                                <span>View learning outcomes</span>
-                                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="chevron-arrow"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                            </span>
-                            <div class="stage-header-right">
-                                <a href="#waitlist" class="btn btn-explore" onclick="event.stopPropagation();">Explore Course 3</a>
-                            </div>
-                        </div>
-                        
-                        <div class="stage-expand-wrapper">
-                            <div class="stage-expand-content">
-                                <p class="stage-description">Refine your musical understanding while expanding your technical ability and developing greater confidence across a wider range of repertoire.</p>
-                                <div class="stage-skills">
-                                    <h4>By the end of this course, you'll be able to:</h4>
-                                    <ul class="skills-bullet-list">
-                                        <li>Perform with greater musical expression.</li>
-                                        <li>Apply musical knowledge more naturally.</li>
-                                        <li>Interpret music with increased confidence.</li>
-                                        <li>Approach new pieces with more independence.</li>
-                                        <li>Continue developing a broader repertoire.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Row 4 (Course 4) -->
-                <div class="timeline-row timeline-row-right">
-                    <div class="roadmap-card-dot"></div>
-                    <div class="stage-card" onclick="toggleStage(this)" tabindex="0" role="button" aria-expanded="false">
-                        <div class="stage-header">
-                            <span class="stage-number-large">04</span>
-                            <h3 class="stage-name">INDEPENDENCE</h3>
-                            <p class="stage-tagline">Continue growing beyond guided learning.</p>
-                            <span class="outcome-toggle-hint">
-                                <span>View learning outcomes</span>
-                                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="chevron-arrow"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                            </span>
-                            <div class="stage-header-right">
-                                <a href="#waitlist" class="btn btn-explore" onclick="event.stopPropagation();">Explore Course 4</a>
-                            </div>
-                        </div>
-                        
-                        <div class="stage-expand-wrapper">
-                            <div class="stage-expand-content">
-                                <p class="stage-description">Develop the confidence and skills to become a more independent pianist who can continue learning and improving beyond the program.</p>
-                                <div class="stage-skills">
-                                    <h4>By the end of this course, you'll be able to:</h4>
-                                    <ul class="skills-bullet-list">
-                                        <li>Learn new music more independently.</li>
-                                        <li>Solve musical challenges with confidence.</li>
-                                        <li>Practice with greater awareness and purpose.</li>
-                                        <li>Identify areas for improvement in your own playing.</li>
-                                        <li>Continue developing as a lifelong pianist.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
+                <div class="timeline-node"></div>
             </div>
+
+            <!-- Step 2 (Right) -->
+            <div class="timeline-step step-right">
+                <div class="timeline-node"></div>
+                <div class="timeline-content">
+                    <div class="timeline-large-number">02</div>
+                    <h3>Practice & Apply</h3>
+                    <p>After each class, you'll receive practice tasks and assignments to reinforce what you've learned and prepare for the next lesson. Each lesson builds directly on the previous one.</p>
+                </div>
+            </div>
+
+            <!-- Step 3 (Left) -->
+            <div class="timeline-step step-left">
+                <div class="timeline-content">
+                    <div class="timeline-large-number">03</div>
+                    <h3>Receive Feedback</h3>
+                    <p>At selected milestones, you can submit a video of your playing for feedback, helping you identify areas to improve and build better playing habits.</p>
+                </div>
+                <div class="timeline-node"></div>
+            </div>
+
+        </div>
+
+        <!-- The Results / Foundations Section -->
+        <div class="roadmap-results-box">
+            <h3 class="results-title">Build Your Foundations</h3>
+            <p class="results-intro">Throughout the 12 weeks, you'll develop essential beginner skills, including:</p>
+            <ul class="skills-grid">
+                <li><span>✓</span> Understand basic music notation and rhythm</li>
+                <li><span>✓</span> Develop foundational musical understanding</li>
+                <li><span>✓</span> Build hand coordination and independence</li>
+                <li><span>✓</span> Develop healthy posture and basic finger technique</li>
+                <li><span>✓</span> Learn foundational scales, chords, and keyboard patterns</li>
+                <li><span>✓</span> Build practical skills through song-based learning from day one</li>
+            </ul>
+        </div>
+
+        <!-- Highlight Summary Box -->
+        <div class="roadmap-summary-box">
+            <p>Songs are carefully chosen to help you develop specific playing skills as you learn — from coordinating both hands and changing finger positions to moving between different positions and playing across a wider range of the keyboard.</p>
+            <p class="roadmap-tagline-quote">Every skill has a purpose, and every lesson prepares you for what comes next.</p>
         </div>
     </section>
 
@@ -289,31 +181,31 @@
         <div class="inside-container">
             <!-- Row 1 -->
             <div class="inside-row">
-                <h3 class="inside-row-title" style="color: var(--rose-gold-light);">Structured Online Lessons</h3>
+                <h3 class="inside-row-title">Structured Online Lessons</h3>
                 <p class="inside-row-desc">Follow a carefully designed curriculum through step-by-step video lessons, allowing you to progress through the pathway at your own pace without feeling overwhelmed.</p>
             </div>
 
             <!-- Row 2 -->
             <div class="inside-row">
-                <h3 class="inside-row-title" style="color: var(--rose-gold-light);">Milestone Feedback</h3>
+                <h3 class="inside-row-title">Milestone Feedback</h3>
                 <p class="inside-row-desc">Submit a video of your playing at key milestones and receive personalized feedback to help you continue progressing with confidence.</p>
             </div>
 
             <!-- Row 3 -->
             <div class="inside-row">
-                <h3 class="inside-row-title" style="color: var(--rose-gold-light);">Practice Guidance</h3>
+                <h3 class="inside-row-title">Practice Guidance</h3>
                 <p class="inside-row-desc">Know what to focus on, what skills to develop, and how each lesson connects to your overall progress.</p>
             </div>
 
             <!-- Row 4 -->
             <div class="inside-row">
-                <h3 class="inside-row-title" style="color: var(--rose-gold-light);">Music Theory Made Practical</h3>
+                <h3 class="inside-row-title">Music Theory Made Practical</h3>
                 <p class="inside-row-desc">Understand the concepts behind the music you play and learn how to apply them naturally at the piano.</p>
             </div>
 
             <!-- Row 5 -->
             <div class="inside-row">
-                <h3 class="inside-row-title" style="color: var(--rose-gold-light);">Downloadable Learning Resources</h3>
+                <h3 class="inside-row-title">Downloadable Learning Resources</h3>
                 <p class="inside-row-desc">Access worksheets, theory exercises, practice materials, and additional resources to support your development.</p>
             </div>
         </div>
@@ -421,8 +313,7 @@
                     style="width: 100%; border-radius: 8px; border: 1px solid var(--border-color); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
             </div>
             <div class="about-text" style="flex: 1.2; min-width: 300px;">
-                <h3
-                    style="font-family: var(--font-heading); color: var(--rose-gold-light); font-size: 1.8rem; margin-bottom: 20px;">
+                <h3 style="margin-bottom: 20px;">
                     Hi, I’m Lois, the creator behind Solkeys Piano.</h3>
                 <p style="font-size: 1rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 18px;">
                     My journey with piano has been shaped by years of teaching students, creating tutorials, arranging music, and developing learning resources to help others grow as musicians.
@@ -441,8 +332,7 @@
     <section id="waitlist">
         <!-- Waitlist Redirection Card -->
         <div class="checkout-card">
-            <h3
-                style="font-family: var(--font-heading); color: var(--rose-gold-light); font-size: 2.2rem; margin-bottom: 25px; letter-spacing: 1px;">
+            <h3 style="margin-bottom: 25px; letter-spacing: 1px;">
                 Your Piano Journey Starts Here</h3>
 
             <div class="checkout-description"
@@ -510,36 +400,7 @@
             });
         });
 
-        // Toggle pathway stages active class on click/keypress
-        function toggleStage(card) {
-            const row = card.closest('.timeline-row');
-            
-            // Close other rows/stages (accordion behavior)
-            document.querySelectorAll('.timeline-row').forEach(otherRow => {
-                if (otherRow !== row) {
-                    otherRow.classList.remove('active-row');
-                    const otherCard = otherRow.querySelector('.stage-card');
-                    if (otherCard) {
-                        otherCard.classList.remove('active');
-                        otherCard.setAttribute('aria-expanded', 'false');
-                    }
-                }
-            });
-            
-            const isActive = card.classList.toggle('active');
-            row.classList.toggle('active-row', isActive);
-            card.setAttribute('aria-expanded', isActive ? 'true' : 'false');
-        }
 
-        // Add keyboard listener for accessibility
-        document.querySelectorAll('.stage-card').forEach(card => {
-            card.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    toggleStage(card);
-                }
-            });
-        });
 
         // URL-neutral smooth scroll for all local anchor links (keeps browser address URL clean)
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -554,6 +415,28 @@
                 }
             });
         });
+
+        // Hero Headline Sliding Phrase Loop
+        const phrases = document.querySelectorAll('.phrase-rotator .phrase');
+        if (phrases.length > 0) {
+            let currentPhraseIndex = 0;
+            setInterval(() => {
+                const current = phrases[currentPhraseIndex];
+                current.classList.remove('active');
+                current.classList.add('exit');
+                
+                currentPhraseIndex = (currentPhraseIndex + 1) % phrases.length;
+                const next = phrases[currentPhraseIndex];
+                next.classList.remove('exit');
+                next.classList.add('active');
+
+                setTimeout(() => {
+                    current.classList.remove('exit');
+                }, 600);
+            }, 2000);
+        }
+
+        // Roadmap Dynamic Scroll SVG Drawing (Removed)
     </script>
 
 </body>
